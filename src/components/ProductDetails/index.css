@@ -1,0 +1,46 @@
+.product-item-cont{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    text-align: left;
+    width: 100vw;
+    min-height: 75vh;
+}
+*{
+    box-sizing: border-box;
+}
+.product-image{
+    width: 300px;
+    height: 300px;
+}
+.product-details-cont{
+    width: 60vw;
+    padding: 10px;
+}
+.product-img-cont{
+    padding: 10px;
+    text-align: center;
+    width: 350px;
+}
+.counter{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 120px;
+}
+.description{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
+.add-to-cart{
+    background-color: rgb(95, 95, 240);
+    color: #ffffff;
+    border-radius: 5px;
+    border: none;
+    height: 30px;
+    margin-left: 10px;
+}
+
+.count{
+    width: 30px;
+}

@@ -1,0 +1,28 @@
+.search-bar{
+    width: 250px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid #bfbfbf;
+    border-radius: 10px;
+    height: 28px;
+    padding: 5px;
+}
+
+.input{
+    border: none;
+}
+.input:focus{
+    outline: none;
+}
+
+.search-btn{
+    height: 23px;
+    background-color: gray;
+}
+
+select{
+    width: 160px;
+    height: 30px;
+    margin: 10px;
+}

@@ -1,0 +1,26 @@
+.home-cont{
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+hr{
+    background-color: #bfbfbf;
+    width: 97%;
+}
+
+.products-div{
+    display: flex;
+    padding: 10px;
+}
+
+.filter-div{
+width: 25%;
+}

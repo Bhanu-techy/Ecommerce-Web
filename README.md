@@ -1,70 +1,95 @@
-# Getting Started with Create React App
+Title
+Ecomerce Web Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Overview
+This project is a React-based E-Commerce frontend application designed to simulate a real-world online shopping experience. Users can browse products, view detailed product information, choose quantities, and add items to a shopping cart. The application emphasizes clean UI, smooth navigation, and efficient state management.
 
-## Available Scripts
 
-In the project directory, you can run:
+User Credentials
+Click to view user credentials
 
-### `npm start`
+```
+You can use any one of the following credentials
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+  username: aakash
+  password: sky@007
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+  username: agastya
+  password: myth#789
 
-### `npm test`
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+The project was developed as part of hands-on learning to strengthen React fundamentals and frontend architecture concepts.
 
-### `npm run build`
+Objectives
+-Build a functional E-Commerce user interface using React
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+-Implement seamless navigation between product listing and product detail pages
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+-Manage cart state efficiently across components
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+-Apply React best practices and reusable component design
 
-### `npm run eject`
+Evaluation Criteria
+-We will evaluate you based on the following:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+-Code Structure: Clean and organized code.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+-Naming Conventions: Proper naming conventions for classes, components, and files.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+-Use of Pre-built JS Packages: Minimize the use of unnecessary pre-built JS package-s.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+-Screen Size Fit: Ensure that the design fits well on all screen sizes.
 
-## Learn More
+-Minimized DOM Size: Keep the DOM size as minimal as possible for performance optimization.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Key Features
+-Product listing with reusable product cards
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+-Search and filter functionality for products
 
-### Code Splitting
+-Detailed product view page
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+-Quantity selection for products
 
-### Analyzing the Bundle Size
+-Add to cart functionality
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+-Dynamic cart updates using global state
 
-### Making a Progressive Web App
+-Smooth navigation using React Router
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+-Responsive UI for better user experience
 
-### Advanced Configuration
+Application Workflow
+User lands on the Home / Products page displaying a list of products
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+User can search or filter products
 
-### Deployment
+Clicking the “View More” button navigates to the Product Details page
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+On the Product Details page:
 
-### `npm run build` fails to minify
+Full product information is displayed
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+-User selects the desired product quantity
+
+-User adds the product to the cart
+
+-Cart state is updated globally and reflected across the application
+
+Cart state is updated globally and reflected across the application
+
+Technologies & Tools
+-React JS
+
+-JavaScript (ES6+)
+
+-HTML5
+
+-CSS3
+
+-React Hooks (useState, useEffect, useContext)
+
+-React Context API – for global cart state management
+
+-React Router DOM – for client-side routing
